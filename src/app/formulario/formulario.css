@@ -1,4 +1,43 @@
+/* pieza.component.scss */
 
+/* ── GOOGLE FONTS ─────────────────────────────── */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+/* ── VARIABLES ────────────────────────────────── */
+:host {
+  /* Palette */
+  --clr-dark:      #1c1510;
+  --clr-dark-mid:  #2a1f17;
+  --clr-dark-card: #231a13;
+  --clr-warm:      #f0e8da;
+  --clr-warm-mid:  #e5d9c8;
+  --clr-amber:     #c8892a;
+  --clr-amber-lt:  #e0a040;
+  --clr-rust:      #8b3a1a;
+  --clr-text:      #f0e8da;
+  --clr-muted:     #9a8272;
+  --clr-border:    rgba(200,160,80,.15);
+
+  /* Typography */
+  --font-display: 'Bebas Neue', sans-serif;
+  --font-body:    'Montserrat', sans-serif;
+
+  display: block;
+}
+
+/* ── RESET ────────────────────────────────────── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+.pw {
+  background: var(--clr-dark);
+  color: var(--clr-text);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+img { display: block; width: 100%; height: 100%; object-fit: cover; }
+a  { text-decoration: none; color: inherit; }
+ul { list-style: none; }
 /* FORM FIELDS */
 .medida-form { display: flex; flex-direction: column; gap: 0; }
 
