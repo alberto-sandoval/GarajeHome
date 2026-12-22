@@ -1,5 +1,35 @@
 # See https://docs.github.com/get-started/getting-started-with-git/ignoring-files for more about ignoring files.
 
+# .gitignore
+
+# ── NUNCA subir a Git ──────────────────
+.env
+.env.*
+*.env
+
+# Logs (pueden contener datos sensibles)
+*.log
+logs/
+
+# Archivos subidos por usuarios
+/uploads/
+
+# Build artifacts
+target/
+dist/
+node_modules/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Certificados SSL
+*.pem
+*.key
+*.crt
+ssl/
+
 # Compiled output
 /dist
 /tmp
