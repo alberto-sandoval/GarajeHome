@@ -31,7 +31,7 @@
     "zone.js": "~0.15.0"
   },
   "devDependencies": {
-    "@angular/build": "^20.0.5",
+    "@angular/build": "^22.3.2",
     "@angular/cli": "^9.0.7",
     "@angular/compiler-cli": "^20.0.0",
     "@types/jasmine": "~5.1.0",
@@ -43,5 +43,12 @@
     "karma-jasmine": "~5.1.0",
     "karma-jasmine-html-reporter": "~2.1.0",
     "typescript": "~5.8.2"
+  },
+  "allowScripts": {
+    "@angular/cli@9.0.7": true,
+    "@parcel/watcher@2.6.0": true,
+    "esbuild@0.28.2": true,
+    "lmdb@3.5.9": true,
+    "msgpackr-extract@3.0.7": true
   }
 }
